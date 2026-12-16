@@ -43,11 +43,12 @@ class Trilinos(bTrilinos):
 
         cmake_options = super().cmake_args()
 
-        if spec.satisfies("+cuda"):
+        if spec.satisfies("+test"):
             cmake_options.append(self.define("Trilinos_ENABLE_Triutils", False))
             cmake_options.append(self.define("Trilinos_ENABLE_TESTS", False))
             cmake_options.append(self.define("STK_ENABLE_TESTS", False))
             cmake_options.append(self.define("STKUnit_tests_ENABLE_TESTS", False))
+        if spec.satisfies("+cuda"):
             machine_name, _ = find_machine.get_current_machine()
             if machine_name == "ellis":
                 cmake_options.append(self.define("Tpetra_ASSUME_GPU_AWARE_MPI", False))

@@ -13,6 +13,8 @@ class KynemaUgf(bKynemaUgf, CtestPackage):
     depends_on("trilinos+test")
     depends_on("trilinos+intrepid2", when="+cuda")
     depends_on("trilinos+intrepid2", when="+rocm")
+    depends_on("kokkos-kernels~shared", when="+cuda")
+    depends_on("kokkos-kernels~shared", when="+rocm")
 
     requires("+hypre")
     requires("+umpire", when="+hypre+cuda")
