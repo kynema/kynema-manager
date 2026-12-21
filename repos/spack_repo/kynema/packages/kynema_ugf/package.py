@@ -16,6 +16,7 @@ class KynemaUgf(bKynemaUgf, CtestPackage):
     depends_on("kokkos-kernels~shared", when="+cuda")
     depends_on("kokkos-kernels~shared", when="+rocm")
 
+    requires("+boost")
     requires("+hypre")
     requires("+umpire", when="+hypre+cuda")
     requires("+tests", when="+cdash_submit")
