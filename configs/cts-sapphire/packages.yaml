@@ -46,7 +46,9 @@ packages:
   netcdf-c:
     require: "+shared+parallel-netcdf build_system=autotools cflags='-std=gnu17' target=x86_64"
   py-netcdf4:
-    require: '@1.7.4+mpi'
+    require: 
+    - '@1.7.4+mpi' 
+    - '^py-setuptools@77:'
   libxml2:
     require: "build_system=autotools"
   mpi:
