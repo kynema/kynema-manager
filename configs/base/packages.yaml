@@ -5,6 +5,8 @@ packages:
     prefer: [build_system=cmake]
   kynema-sgf:
     prefer: [+tiny_profile]
+  py-netcdf4:
+    require: "@1.7.2"
   tioga:
     prefer: [~nodegid]
   trilinos:
