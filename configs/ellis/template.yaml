@@ -4,10 +4,10 @@ spack:
     reuse: false
   view: false
   specs:
-    - kynema-driver~kynema_sgf_gpu~kynema_ugf_gpu~cuda@main %gcc ^kynema-ugf+fftw+trilinos-solvers@main ^kynema-sgf+fft+hypre+hdf5+kynema-fmb+netcdf+masa+openfast+waves2amr@main ^tioga@main
-    - kynema-driver~kynema_sgf_gpu~kynema_ugf_gpu~cuda@main %llvm ^kynema-ugf+fftw+trilinos-solvers@main ^kynema-sgf+fft+hypre+hdf5+kynema-fmb+netcdf+masa+openfast+waves2amr@main ^tioga@main
-    - kynema-driver~kynema_sgf_gpu~kynema_ugf_gpu~cuda+asan@main build_type=Debug %llvm ^kynema-ugf+fftw+trilinos-solvers+asan@main build_type=Debug ^kynema-sgf+fft+hypre+hdf5+kynema-fmb+netcdf+openfast+waves2amr+asan@main build_type=Debug ^tioga+asan@main build_type=Debug ^trilinos+asan build_type=Debug ^hypre+asan build_type=Debug
-    - kynema-driver+kynema_sgf_gpu+kynema_ugf_gpu+cuda@main cuda_arch=80 %gcc ^kynema-ugf+fftw+trilinos-solvers@main ^kynema-sgf+fft+hypre+hdf5+netcdf+kynema-fmb+openfast+waves2amr@main ^tioga@main
+    - kynema-driver~kynema_sgf_gpu~kynema_ugf_gpu~cuda@main %gcc ^kynema-ugf+boost+fftw+trilinos-solvers@main ^kynema-sgf+fft+hypre+hdf5+kynema-fmb+netcdf+masa+openfast+waves2amr@main ^tioga@main
+    - kynema-driver~kynema_sgf_gpu~kynema_ugf_gpu~cuda@main %llvm ^kynema-ugf+boost+fftw+trilinos-solvers@main ^kynema-sgf+fft+hypre+hdf5+kynema-fmb+netcdf+masa+openfast+waves2amr@main ^tioga@main
+    - kynema-driver~kynema_sgf_gpu~kynema_ugf_gpu~cuda+asan@main build_type=Debug %llvm ^kynema-ugf+boost+fftw+trilinos-solvers+asan@main build_type=Debug ^kynema-sgf+fft+hypre+hdf5+kynema-fmb+netcdf+openfast+waves2amr+asan@main build_type=Debug ^tioga+asan@main build_type=Debug ^trilinos+asan build_type=Debug ^hypre+asan build_type=Debug
+    - kynema-driver+kynema_sgf_gpu+kynema_ugf_gpu+cuda@main cuda_arch=80 %gcc ^kynema-ugf+boost+fftw+trilinos-solvers@main ^kynema-sgf+fft+hypre+hdf5+netcdf+kynema-fmb+openfast+waves2amr@main ^tioga@main
     - kynema-fmb@main+tests+klu %gcc
     - kynema-fmb@main+tests+klu %llvm
     - kynema-fmb@main+tests+klu+asan build_type=Debug %llvm
