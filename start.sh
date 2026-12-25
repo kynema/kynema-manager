@@ -89,6 +89,10 @@ function spack-start() {
       spack -E repo add ${KYNEMA_MANAGER}/repos/spack_repo/kynema
     fi
 
+    if [[ -z $(spack repo list | awk '{print $2" "$4}' | grep "meshing $KYNEMA_MANAGER") ]]; then
+      spack -E repo add ${KYNEMA_MANAGER}/repos/spack_repo/meshing
+    fi
+
     if [[ -z $(spack config --scope site blame bootstrap | grep spack-bootstrap-store) ]]; then
       if [[ "$(spack manager find-machine | awk '{print $2}')" == "cee" ]]; then
         spack -E bootstrap add --scope site --trust wind-binaries /projects/wind/spack-bootstrap-store/metadata/binaries
